@@ -2,7 +2,7 @@
 
 # stampim-agent
 
-![Requests don't get lost between chats and spreadsheets](demo/digital-firm/digital-firm-en.gif)
+![One core. Any profession. One click.](demo/conveyor/conveyor-v3-en.gif)
 
 **Digital employees inside your corporate system — not a chatbot on the side.**
 
