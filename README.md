@@ -2,7 +2,7 @@
 
 # stampim-agent
 
-![One core. Any profession. One click.](demo/conveyor/conveyor-v3-en.gif)
+![Requests don't get lost between chats and spreadsheets](demo/digital-firm/digital-firm-en.gif)
 
 **Digital employees inside your corporate system — not a chatbot on the side.**
 
@@ -53,8 +53,8 @@ on retail it costs half as much.
 
 Conditions: one attempt per task; deepseek-flash for both the agent and the user
 simulator; score by database state after the dialogue (the NL judge was not
-called); runs were done locally and have not yet been submitted to the public
-leaderboard.
+called); the results have been submitted to the Open Agent Leaderboard (PR open,
+awaiting maintainers).
 
 | Benchmark | Agent | Score | Tasks | Steps per task | Agent cost per task | Total cost per task |
 |---|---|---:|---:|---:|---:|---:|
